@@ -45,6 +45,9 @@
   "scripts": {
     "build": "bun scripts/build.ts",
     "check": "bunx tsc -p tsconfig.check.json --noEmit",
+    "example:imperative": "bun examples/imperative.ts",
+    "example:react": "bun examples/react.tsx",
+    "example:solid": "bun --preload @opentui/solid/preload examples/solid.tsx",
     "fmt": "oxfmt --write .",
     "fmt:check": "oxfmt --check .",
     "test": "bun test tests",

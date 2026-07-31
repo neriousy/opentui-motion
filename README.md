@@ -272,6 +272,20 @@ engine.attach(renderer)
 All easing names supported by OpenTUI's `Timeline` are accepted, including `linear`, `inQuad`, `outQuad`, `inOutQuad`,
 `inOutSine`, `outBounce`, `outElastic`, `inBack`, `outBack`, and `inOutBack`.
 
+## Runnable examples
+
+The repository includes three focused programs that use the same APIs shown above:
+
+| Command                      | Demonstrates                                                    |
+| ---------------------------- | --------------------------------------------------------------- |
+| `bun run example:imperative` | Tweens, bounce, springs, colors, spinner, and playback controls |
+| `bun run example:react`      | Presets, stagger, `<motion>`, hover/press, and spinner          |
+| `bun run example:solid`      | The same primitives through Solid, including keyed replay       |
+
+See the [examples directory](https://github.com/neriousy/opentui-motion/tree/main/examples) for controls and copying
+notes. The larger, recordable tour lives in the
+[opentui-motion-showcase](https://github.com/neriousy/opentui-motion-showcase).
+
 ## Scope of 0.1
 
 - Prefer `translateX` and `translateY` for movement. OpenTUI's `x` and `y` getters are screen-relative while their
