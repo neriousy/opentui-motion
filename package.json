@@ -1,0 +1,81 @@
+{
+  "name": "opentui-motion",
+  "version": "0.1.0",
+  "description": "Declarative motion and spring animations for OpenTUI",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/neriousy/opentui-motion.git"
+  },
+  "homepage": "https://github.com/neriousy/opentui-motion#readme",
+  "bugs": {
+    "url": "https://github.com/neriousy/opentui-motion/issues"
+  },
+  "keywords": [
+    "opentui",
+    "animation",
+    "motion",
+    "spring",
+    "terminal",
+    "tui"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "module": "./dist/index.js",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    },
+    "./solid": {
+      "types": "./dist/solid.d.ts",
+      "import": "./dist/solid.js"
+    }
+  },
+  "scripts": {
+    "build": "bun scripts/build.ts",
+    "check": "bunx tsc -p tsconfig.check.json --noEmit",
+    "fmt": "oxfmt --write .",
+    "fmt:check": "oxfmt --check .",
+    "test": "bun test tests",
+    "test:dist": "bun scripts/test-dist.ts",
+    "prepublishOnly": "bun run test && bun run check && bun run build && bun run test:dist"
+  },
+  "peerDependencies": {
+    "@opentui/core": ">=0.4.5",
+    "@opentui/react": ">=0.4.5",
+    "@opentui/solid": ">=0.4.5"
+  },
+  "peerDependenciesMeta": {
+    "@opentui/react": {
+      "optional": true
+    },
+    "@opentui/solid": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@opentui/core": "0.4.5",
+    "@opentui/react": "0.4.5",
+    "@opentui/solid": "0.4.5",
+    "@types/bun": "latest",
+    "oxfmt": "0.41.0",
+    "react": "^19.2.0",
+    "solid-js": "1.9.12",
+    "typescript": "^5.9.2"
+  },
+  "engines": {
+    "bun": ">=1.3.0",
+    "node": ">=20"
+  }
+}

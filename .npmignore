@@ -1,0 +1,7 @@
+src/
+tests/
+examples/
+scripts/
+types/
+tsconfig*.json
+bun.lock
